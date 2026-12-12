@@ -1,6 +1,6 @@
 <h1 align="center">Hi there 👋, I'm Olympia</h1>
 <p align="center">
-  PhD Candidate in the <a href="https://www.ini.uzh.ch/en/research/groups/ncs.html">Neuromorphic Cognitive Systems (NCS)</a> group @ <a href="https://www.ini.uzh.ch/en.html">Institute of Neuroinformatics</a> (UZH & ETH Zurich)
+  Currently a PhD Candidate in the <a href="https://www.ini.uzh.ch/en/research/groups/ncs.html">Neuromorphic Cognitive Systems (NCS)</a> group @ <a href="https://www.ini.uzh.ch/en.html">Institute of Neuroinformatics</a> (UZH & ETH Zurich).
 </p>
 
 <p align="center">
